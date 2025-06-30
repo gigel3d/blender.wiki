@@ -1,5 +1,3 @@
-Blender Code Snippets
-
 ### **Rename selected objects**
 ```
 import bpy
